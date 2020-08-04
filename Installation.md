@@ -33,9 +33,8 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main
 sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
 ```
 *if step 2.2 Error, you must follow this command*
-**Note** The Error is 
 
-`gpg: can't connect to the agent: IPC connect call failed`
+**Note** The Error is| `gpg: can't connect to the agent: IPC connect call failed`
 
 The command :
 
