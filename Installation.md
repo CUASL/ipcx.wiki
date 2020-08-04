@@ -16,8 +16,11 @@ Matlab| 2020a
 ## ROS on WSL installation
 In this tutorial, We will show you how to install ROS on WSL Ubuntu 20.04 LTS.
 
-Use the package manager [pip](https://pip.pypa.io/en/stable/) to install foobar.
+step 1 open WSL
+step 2 run following command
 
+**Setup your sources.list**
+Setup your computer to accept software from packages.ros.org.
 ```bash
-pip install foobar
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 ```
