@@ -25,6 +25,6 @@ isRun check IPC is running or not
 spin create loop
 
 * **Parameter:** -
-* **Return:** [boolean] - True for running, False for not running
+* **Return:** -
 
 
