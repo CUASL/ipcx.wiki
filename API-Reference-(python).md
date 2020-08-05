@@ -51,3 +51,8 @@ publish will publish message through the pipe that is called topic. if you subsc
     * message : [string] 
     * show : [string] setting show send message. "off" for off showing message (default) and "on" for showing message
 * **Return:** -
+
+
+***
+`class ipcx.client(topic,callback = None)`
+This class will initialize client that subscribe topic
