@@ -64,3 +64,15 @@ Desktop-Full Install: (Recommended) : Everything in Desktop plus 2D/3D simulator
 ```bash
 sudo apt install ros-noetic-desktop-full
 ```
+
+**2.4 Environment setup**
+```bash
+source /opt/ros/noetic/setup.bash
+```
+
+```bash
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+
